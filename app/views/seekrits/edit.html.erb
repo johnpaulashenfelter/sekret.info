@@ -1,0 +1,12 @@
+<% content_for :title, "Editing seekrit" %>
+
+<h1>Editing seekrit</h1>
+
+<%= render "form", seekrit: @seekrit %>
+
+<br>
+
+<div>
+  <%= link_to "Show this seekrit", @seekrit %> |
+  <%= link_to "Back to seekrits", seekrits_path %>
+</div>

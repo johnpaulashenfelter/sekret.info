@@ -1,0 +1,2 @@
+module SeekritsHelper
+end

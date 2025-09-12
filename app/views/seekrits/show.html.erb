@@ -1,0 +1,10 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @seekrit %>
+
+<div>
+  <%= link_to "Edit this seekrit", edit_seekrit_path(@seekrit) %> |
+  <%= link_to "Back to seekrits", seekrits_path %>
+
+  <%= button_to "Destroy this seekrit", @seekrit, method: :delete %>
+</div>

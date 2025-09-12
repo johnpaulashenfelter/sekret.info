@@ -1,0 +1,16 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Seekrits" %>
+
+<h1>Seekrits</h1>
+
+<div id="seekrits">
+  <% @seekrits.each do |seekrit| %>
+    <%= render seekrit %>
+    <p>
+      <%= link_to "Show this seekrit", seekrit %>
+    </p>
+  <% end %>
+</div>
+
+<%= link_to "New seekrit", new_seekrit_path %>
