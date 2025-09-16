@@ -1,4 +1,5 @@
 class Seekrit < ApplicationRecord
- self.filter_attributes += [:content]
- encrypts :content
+	belongs_to :user
+	self.filter_attributes += [:content]
+	encrypts :content
 end
