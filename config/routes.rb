@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  mount Audits1984::Engine => "/console"
   resource :session
   resources :passwords, param: :token
   resources :seekrits

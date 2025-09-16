@@ -23,5 +23,6 @@ module Sekret
     #
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
+    config.console1984.protected_environments = %i[ production development ]
   end
 end
