@@ -1,4 +1,5 @@
 class SeekritsController < ApplicationController
+  before_action :require_authentication
   before_action :set_seekrit, only: %i[ show edit update destroy ]
 
   # GET /seekrits or /seekrits.json
