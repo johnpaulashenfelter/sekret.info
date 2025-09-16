@@ -453,3 +453,5 @@ This scope will be reviewed annually or upon:
 
 
 sekret.info
+
+Sekret.all.find_each { |s| s.content_will_change!; s.save!(validate: false, touch: false) }
