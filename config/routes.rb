@@ -1,5 +1,6 @@
 Rails.application.routes.draw do
   mount Audits1984::Engine => "/console"
+  mount Blazer::Engine, at: "blazer"
   resource :session
   resources :passwords, param: :token
   resources :seekrits
